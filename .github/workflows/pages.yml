@@ -1,4 +1,4 @@
-name: Publish Island Adventures Apple
+name: Publish Island Adventures Apple Preview 2
 
 on:
   push:
@@ -28,7 +28,7 @@ jobs:
       - name: Extract both games
         run: |
           mkdir -p site
-          unzip -o Island_Adventures_Apple_Dual_Preview.zip -d site
+          unzip -o Island_Adventures_Apple_Dual_Preview_2.zip -d site
           test -f site/index.html
           test -f site/corrin/index.html
           test -f site/yuna/index.html
